@@ -1,0 +1,8 @@
+data/raw/
+data/processed/*.duckdb
+__pycache__/
+*.pyc
+outputs/*.png
+tableau/templates/
+tableau/*.twbr
+hyperd.log

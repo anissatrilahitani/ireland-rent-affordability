@@ -1,0 +1,91 @@
+quarter,region,standardised_rent_eur,yoy_pct
+2019Q1,Dublin,1680.05,6.1
+2019Q1,GDA excluding Dublin,1200.47,5.0
+2019Q1,Outside GDA,873.06,8.5
+2019Q2,Dublin,1730.1,5.5
+2019Q2,GDA excluding Dublin,1241.09,7.0
+2019Q2,Outside GDA,882.97,6.5
+2019Q3,Dublin,1757.39,3.8
+2019Q3,GDA excluding Dublin,1257.71,6.3
+2019Q3,Outside GDA,928.41,6.2
+2019Q4,Dublin,1713.8,3.5
+2019Q4,GDA excluding Dublin,1257.57,5.7
+2019Q4,Outside GDA,890.06,4.6
+2020Q1,Dublin,1741.94,3.7
+2020Q1,GDA excluding Dublin,1302.17,8.5
+2020Q1,Outside GDA,897.75,2.8
+2020Q2,Dublin,1716.61,-0.8
+2020Q2,GDA excluding Dublin,1272.12,2.5
+2020Q2,Outside GDA,904.57,2.4
+2020Q3,Dublin,1778.51,1.2
+2020Q3,GDA excluding Dublin,1274.33,1.3
+2020Q3,Outside GDA,958.68,3.3
+2020Q4,Dublin,1735.8,1.3
+2020Q4,GDA excluding Dublin,1310.22,4.2
+2020Q4,Outside GDA,936.36,5.2
+2021Q1,Dublin,1774.31,1.9
+2021Q1,GDA excluding Dublin,1328.08,2.0
+2021Q1,Outside GDA,967.27,7.7
+2021Q2,Dublin,1803.55,5.1
+2021Q2,GDA excluding Dublin,1383.46,8.8
+2021Q2,Outside GDA,1004.53,11.1
+2021Q3,Dublin,1871.93,5.3
+2021Q3,GDA excluding Dublin,1394.85,9.5
+2021Q3,Outside GDA,1064.21,11.0
+2021Q4,Dublin,1863.93,7.4
+2021Q4,GDA excluding Dublin,1355.77,3.5
+2021Q4,Outside GDA,1029.52,9.9
+2022Q1,Dublin,1887.27,6.4
+2022Q1,GDA excluding Dublin,1376.75,3.7
+2022Q1,Outside GDA,1023.63,5.8
+2022Q2,Dublin,1924.31,6.7
+2022Q2,GDA excluding Dublin,1370.23,-1.0
+2022Q2,Outside GDA,1048.0,4.3
+2022Q3,Dublin,1927.14,2.9
+2022Q3,GDA excluding Dublin,1415.36,1.5
+2022Q3,Outside GDA,1109.55,4.3
+2022Q4,Dublin,1971.66,5.8
+2022Q4,GDA excluding Dublin,1449.48,6.9
+2022Q4,Outside GDA,1086.34,5.5
+2023Q1,Dublin,1991.38,5.5
+2023Q1,GDA excluding Dublin,1474.1,7.1
+2023Q1,Outside GDA,1094.55,6.9
+2023Q2,Dublin,2078.65,8.0
+2023Q2,GDA excluding Dublin,1526.57,11.4
+2023Q2,Outside GDA,1166.18,11.3
+2023Q3,Dublin,2109.54,9.5
+2023Q3,GDA excluding Dublin,1547.99,9.4
+2023Q3,Outside GDA,1241.46,11.9
+2023Q4,Dublin,2077.76,5.4
+2023Q4,GDA excluding Dublin,1582.84,9.2
+2023Q4,Outside GDA,1212.4,11.6
+2024Q1,Dublin,2107.0,5.8
+2024Q1,GDA excluding Dublin,1543.93,4.7
+2024Q1,Outside GDA,1214.23,10.9
+2024Q2,Dublin,2162.43,4.0
+2024Q2,GDA excluding Dublin,1599.1,4.8
+2024Q2,Outside GDA,1275.04,9.3
+2024Q3,Dublin,2203.18,4.4
+2024Q3,GDA excluding Dublin,1654.48,6.9
+2024Q3,Outside GDA,1332.58,7.3
+2024Q4,Dublin,2164.15,4.2
+2024Q4,GDA excluding Dublin,1649.58,4.2
+2024Q4,Outside GDA,1294.35,6.8
+2025Q1,Dublin,2164.59,2.7
+2025Q1,GDA excluding Dublin,1646.74,6.7
+2025Q1,Outside GDA,1315.5,8.3
+2025Q2,Dublin,2218.8,2.6
+2025Q2,GDA excluding Dublin,1709.29,6.9
+2025Q2,Outside GDA,1358.4,6.5
+2025Q3,Dublin,2296.06,4.2
+2025Q3,GDA excluding Dublin,1739.16,5.1
+2025Q3,Outside GDA,1435.34,7.7
+2025Q4,Dublin,2247.37,3.8
+2025Q4,GDA excluding Dublin,1696.0,2.8
+2025Q4,Outside GDA,1382.14,6.8
+2026Q1,Dublin,2342.86,8.2
+2026Q1,GDA excluding Dublin,1804.92,9.6
+2026Q1,Outside GDA,1430.91,8.8
+2026Q2,Dublin,2449.33,10.4
+2026Q2,GDA excluding Dublin,1916.44,12.1
+2026Q2,Outside GDA,1602.0,17.9

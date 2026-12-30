@@ -1,0 +1,2017 @@
+quarter,local_authority,completions
+2011Q1,Cork City Council,39
+2011Q1,Clare County Council,52
+2011Q1,Cavan County Council,61
+2011Q1,Cork County Council,168
+2011Q1,Carlow County Council,17
+2011Q1,Dublin City Council,72
+2011Q1,Dún Laoghaire Rathdown County Council,30
+2011Q1,Donegal County Council,118
+2011Q1,Fingal County Council,144
+2011Q1,Galway County Council,93
+2011Q1,Galway City Council,15
+2011Q1,Kildare County Council,126
+2011Q1,Kilkenny County Council,40
+2011Q1,Kerry County Council,62
+2011Q1,Longford County Council,11
+2011Q1,Louth County Council,48
+2011Q1,Limerick City & County Council,54
+2011Q1,Leitrim County Council,42
+2011Q1,Laois County Council,34
+2011Q1,Meath County Council,70
+2011Q1,Monaghan County Council,26
+2011Q1,Mayo County Council,67
+2011Q1,Offaly County Council,28
+2011Q1,Roscommon County Council,26
+2011Q1,South Dublin County Council,41
+2011Q1,Sligo County Council,52
+2011Q1,Tipperary County Council,63
+2011Q1,Waterford City & County Council,96
+2011Q1,Westmeath County Council,33
+2011Q1,Wicklow County Council,74
+2011Q1,Wexford County Council,73
+2011Q1,Ireland,1875
+2011Q2,Cork City Council,36
+2011Q2,Clare County Council,49
+2011Q2,Cavan County Council,28
+2011Q2,Cork County Council,200
+2011Q2,Carlow County Council,24
+2011Q2,Dublin City Council,109
+2011Q2,Dún Laoghaire Rathdown County Council,68
+2011Q2,Donegal County Council,139
+2011Q2,Fingal County Council,134
+2011Q2,Galway County Council,108
+2011Q2,Galway City Council,17
+2011Q2,Kildare County Council,42
+2011Q2,Kilkenny County Council,50
+2011Q2,Kerry County Council,67
+2011Q2,Longford County Council,14
+2011Q2,Louth County Council,53
+2011Q2,Limerick City & County Council,49
+2011Q2,Leitrim County Council,13
+2011Q2,Laois County Council,33
+2011Q2,Meath County Council,64
+2011Q2,Monaghan County Council,21
+2011Q2,Mayo County Council,59
+2011Q2,Offaly County Council,36
+2011Q2,Roscommon County Council,54
+2011Q2,South Dublin County Council,16
+2011Q2,Sligo County Council,34
+2011Q2,Tipperary County Council,94
+2011Q2,Waterford City & County Council,29
+2011Q2,Westmeath County Council,37
+2011Q2,Wicklow County Council,37
+2011Q2,Wexford County Council,77
+2011Q2,Ireland,1791
+2011Q3,Cork City Council,51
+2011Q3,Clare County Council,47
+2011Q3,Cavan County Council,45
+2011Q3,Cork County Council,164
+2011Q3,Carlow County Council,24
+2011Q3,Dublin City Council,41
+2011Q3,Dún Laoghaire Rathdown County Council,15
+2011Q3,Donegal County Council,115
+2011Q3,Fingal County Council,96
+2011Q3,Galway County Council,105
+2011Q3,Galway City Council,9
+2011Q3,Kildare County Council,42
+2011Q3,Kilkenny County Council,84
+2011Q3,Kerry County Council,77
+2011Q3,Longford County Council,12
+2011Q3,Louth County Council,31
+2011Q3,Limerick City & County Council,55
+2011Q3,Leitrim County Council,14
+2011Q3,Laois County Council,25
+2011Q3,Meath County Council,76
+2011Q3,Monaghan County Council,33
+2011Q3,Mayo County Council,124
+2011Q3,Offaly County Council,24
+2011Q3,Roscommon County Council,38
+2011Q3,South Dublin County Council,29
+2011Q3,Sligo County Council,35
+2011Q3,Tipperary County Council,73
+2011Q3,Waterford City & County Council,30
+2011Q3,Westmeath County Council,24
+2011Q3,Wicklow County Council,60
+2011Q3,Wexford County Council,89
+2011Q3,Ireland,1687
+2011Q4,Cork City Council,25
+2011Q4,Clare County Council,57
+2011Q4,Cavan County Council,37
+2011Q4,Cork County Council,194
+2011Q4,Carlow County Council,38
+2011Q4,Dublin City Council,83
+2011Q4,Dún Laoghaire Rathdown County Council,17
+2011Q4,Donegal County Council,88
+2011Q4,Fingal County Council,33
+2011Q4,Galway County Council,114
+2011Q4,Galway City Council,11
+2011Q4,Kildare County Council,76
+2011Q4,Kilkenny County Council,54
+2011Q4,Kerry County Council,79
+2011Q4,Longford County Council,13
+2011Q4,Louth County Council,37
+2011Q4,Limerick City & County Council,95
+2011Q4,Leitrim County Council,16
+2011Q4,Laois County Council,33
+2011Q4,Meath County Council,68
+2011Q4,Monaghan County Council,32
+2011Q4,Mayo County Council,88
+2011Q4,Offaly County Council,29
+2011Q4,Roscommon County Council,31
+2011Q4,South Dublin County Council,36
+2011Q4,Sligo County Council,24
+2011Q4,Tipperary County Council,68
+2011Q4,Waterford City & County Council,35
+2011Q4,Westmeath County Council,28
+2011Q4,Wicklow County Council,47
+2011Q4,Wexford County Council,55
+2011Q4,Ireland,1641
+2012Q1,Cork City Council,20
+2012Q1,Clare County Council,44
+2012Q1,Cavan County Council,20
+2012Q1,Cork County Council,122
+2012Q1,Carlow County Council,17
+2012Q1,Dublin City Council,57
+2012Q1,Dún Laoghaire Rathdown County Council,13
+2012Q1,Donegal County Council,114
+2012Q1,Fingal County Council,29
+2012Q1,Galway County Council,77
+2012Q1,Galway City Council,6
+2012Q1,Kildare County Council,51
+2012Q1,Kilkenny County Council,26
+2012Q1,Kerry County Council,46
+2012Q1,Longford County Council,17
+2012Q1,Louth County Council,23
+2012Q1,Limerick City & County Council,27
+2012Q1,Leitrim County Council,15
+2012Q1,Laois County Council,24
+2012Q1,Meath County Council,41
+2012Q1,Monaghan County Council,42
+2012Q1,Mayo County Council,41
+2012Q1,Offaly County Council,15
+2012Q1,Roscommon County Council,19
+2012Q1,South Dublin County Council,11
+2012Q1,Sligo County Council,62
+2012Q1,Tipperary County Council,40
+2012Q1,Waterford City & County Council,18
+2012Q1,Westmeath County Council,24
+2012Q1,Wicklow County Council,23
+2012Q1,Wexford County Council,47
+2012Q1,Ireland,1131
+2012Q2,Cork City Council,27
+2012Q2,Clare County Council,38
+2012Q2,Cavan County Council,23
+2012Q2,Cork County Council,115
+2012Q2,Carlow County Council,10
+2012Q2,Dublin City Council,37
+2012Q2,Dún Laoghaire Rathdown County Council,11
+2012Q2,Donegal County Council,74
+2012Q2,Fingal County Council,29
+2012Q2,Galway County Council,71
+2012Q2,Galway City Council,7
+2012Q2,Kildare County Council,44
+2012Q2,Kilkenny County Council,18
+2012Q2,Kerry County Council,48
+2012Q2,Longford County Council,24
+2012Q2,Louth County Council,28
+2012Q2,Limerick City & County Council,55
+2012Q2,Leitrim County Council,7
+2012Q2,Laois County Council,43
+2012Q2,Meath County Council,47
+2012Q2,Monaghan County Council,18
+2012Q2,Mayo County Council,56
+2012Q2,Offaly County Council,18
+2012Q2,Roscommon County Council,25
+2012Q2,South Dublin County Council,23
+2012Q2,Sligo County Council,67
+2012Q2,Tipperary County Council,30
+2012Q2,Waterford City & County Council,19
+2012Q2,Westmeath County Council,18
+2012Q2,Wicklow County Council,38
+2012Q2,Wexford County Council,49
+2012Q2,Ireland,1117
+2012Q3,Cork City Council,26
+2012Q3,Clare County Council,39
+2012Q3,Cavan County Council,23
+2012Q3,Cork County Council,129
+2012Q3,Carlow County Council,11
+2012Q3,Dublin City Council,68
+2012Q3,Dún Laoghaire Rathdown County Council,33
+2012Q3,Donegal County Council,92
+2012Q3,Fingal County Council,24
+2012Q3,Galway County Council,72
+2012Q3,Galway City Council,4
+2012Q3,Kildare County Council,42
+2012Q3,Kilkenny County Council,21
+2012Q3,Kerry County Council,40
+2012Q3,Longford County Council,29
+2012Q3,Louth County Council,59
+2012Q3,Limerick City & County Council,47
+2012Q3,Leitrim County Council,13
+2012Q3,Laois County Council,31
+2012Q3,Meath County Council,42
+2012Q3,Monaghan County Council,27
+2012Q3,Mayo County Council,54
+2012Q3,Offaly County Council,23
+2012Q3,Roscommon County Council,16
+2012Q3,South Dublin County Council,20
+2012Q3,Sligo County Council,22
+2012Q3,Tipperary County Council,57
+2012Q3,Waterford City & County Council,23
+2012Q3,Westmeath County Council,21
+2012Q3,Wicklow County Council,58
+2012Q3,Wexford County Council,39
+2012Q3,Ireland,1205
+2012Q4,Cork City Council,22
+2012Q4,Clare County Council,39
+2012Q4,Cavan County Council,33
+2012Q4,Cork County Council,148
+2012Q4,Carlow County Council,17
+2012Q4,Dublin City Council,71
+2012Q4,Dún Laoghaire Rathdown County Council,34
+2012Q4,Donegal County Council,78
+2012Q4,Fingal County Council,49
+2012Q4,Galway County Council,91
+2012Q4,Galway City Council,5
+2012Q4,Kildare County Council,70
+2012Q4,Kilkenny County Council,44
+2012Q4,Kerry County Council,84
+2012Q4,Longford County Council,7
+2012Q4,Louth County Council,81
+2012Q4,Limerick City & County Council,108
+2012Q4,Leitrim County Council,9
+2012Q4,Laois County Council,26
+2012Q4,Meath County Council,63
+2012Q4,Monaghan County Council,15
+2012Q4,Mayo County Council,45
+2012Q4,Offaly County Council,26
+2012Q4,Roscommon County Council,16
+2012Q4,South Dublin County Council,75
+2012Q4,Sligo County Council,18
+2012Q4,Tipperary County Council,41
+2012Q4,Waterford City & County Council,38
+2012Q4,Westmeath County Council,20
+2012Q4,Wicklow County Council,30
+2012Q4,Wexford County Council,55
+2012Q4,Ireland,1458
+2013Q1,Cork City Council,16
+2013Q1,Clare County Council,27
+2013Q1,Cavan County Council,15
+2013Q1,Cork County Council,88
+2013Q1,Carlow County Council,7
+2013Q1,Dublin City Council,36
+2013Q1,Dún Laoghaire Rathdown County Council,22
+2013Q1,Donegal County Council,54
+2013Q1,Fingal County Council,27
+2013Q1,Galway County Council,75
+2013Q1,Galway City Council,3
+2013Q1,Kildare County Council,34
+2013Q1,Kilkenny County Council,19
+2013Q1,Kerry County Council,39
+2013Q1,Longford County Council,8
+2013Q1,Louth County Council,48
+2013Q1,Limerick City & County Council,46
+2013Q1,Leitrim County Council,10
+2013Q1,Laois County Council,13
+2013Q1,Meath County Council,36
+2013Q1,Monaghan County Council,16
+2013Q1,Mayo County Council,38
+2013Q1,Offaly County Council,12
+2013Q1,Roscommon County Council,22
+2013Q1,South Dublin County Council,28
+2013Q1,Sligo County Council,30
+2013Q1,Tipperary County Council,25
+2013Q1,Waterford City & County Council,23
+2013Q1,Westmeath County Council,13
+2013Q1,Wicklow County Council,30
+2013Q1,Wexford County Council,29
+2013Q1,Ireland,889
+2013Q2,Cork City Council,69
+2013Q2,Clare County Council,31
+2013Q2,Cavan County Council,17
+2013Q2,Cork County Council,101
+2013Q2,Carlow County Council,10
+2013Q2,Dublin City Council,111
+2013Q2,Dún Laoghaire Rathdown County Council,24
+2013Q2,Donegal County Council,60
+2013Q2,Fingal County Council,25
+2013Q2,Galway County Council,57
+2013Q2,Galway City Council,31
+2013Q2,Kildare County Council,52
+2013Q2,Kilkenny County Council,34
+2013Q2,Kerry County Council,42
+2013Q2,Longford County Council,7
+2013Q2,Louth County Council,79
+2013Q2,Limerick City & County Council,36
+2013Q2,Leitrim County Council,12
+2013Q2,Laois County Council,24
+2013Q2,Meath County Council,37
+2013Q2,Monaghan County Council,15
+2013Q2,Mayo County Council,45
+2013Q2,Offaly County Council,14
+2013Q2,Roscommon County Council,16
+2013Q2,South Dublin County Council,25
+2013Q2,Sligo County Council,15
+2013Q2,Tipperary County Council,38
+2013Q2,Waterford City & County Council,21
+2013Q2,Westmeath County Council,18
+2013Q2,Wicklow County Council,41
+2013Q2,Wexford County Council,39
+2013Q2,Ireland,1146
+2013Q3,Cork City Council,14
+2013Q3,Clare County Council,26
+2013Q3,Cavan County Council,16
+2013Q3,Cork County Council,103
+2013Q3,Carlow County Council,16
+2013Q3,Dublin City Council,57
+2013Q3,Dún Laoghaire Rathdown County Council,30
+2013Q3,Donegal County Council,62
+2013Q3,Fingal County Council,61
+2013Q3,Galway County Council,62
+2013Q3,Galway City Council,9
+2013Q3,Kildare County Council,51
+2013Q3,Kilkenny County Council,31
+2013Q3,Kerry County Council,54
+2013Q3,Longford County Council,9
+2013Q3,Louth County Council,37
+2013Q3,Limerick City & County Council,24
+2013Q3,Leitrim County Council,10
+2013Q3,Laois County Council,18
+2013Q3,Meath County Council,33
+2013Q3,Monaghan County Council,18
+2013Q3,Mayo County Council,41
+2013Q3,Offaly County Council,10
+2013Q3,Roscommon County Council,20
+2013Q3,South Dublin County Council,33
+2013Q3,Sligo County Council,23
+2013Q3,Tipperary County Council,23
+2013Q3,Waterford City & County Council,24
+2013Q3,Westmeath County Council,17
+2013Q3,Wicklow County Council,41
+2013Q3,Wexford County Council,60
+2013Q3,Ireland,1033
+2013Q4,Cork City Council,59
+2013Q4,Clare County Council,39
+2013Q4,Cavan County Council,21
+2013Q4,Cork County Council,119
+2013Q4,Carlow County Council,9
+2013Q4,Dublin City Council,90
+2013Q4,Dún Laoghaire Rathdown County Council,132
+2013Q4,Donegal County Council,74
+2013Q4,Fingal County Council,72
+2013Q4,Galway County Council,67
+2013Q4,Galway City Council,7
+2013Q4,Kildare County Council,57
+2013Q4,Kilkenny County Council,28
+2013Q4,Kerry County Council,59
+2013Q4,Longford County Council,11
+2013Q4,Louth County Council,41
+2013Q4,Limerick City & County Council,108
+2013Q4,Leitrim County Council,9
+2013Q4,Laois County Council,30
+2013Q4,Meath County Council,54
+2013Q4,Monaghan County Council,36
+2013Q4,Mayo County Council,90
+2013Q4,Offaly County Council,19
+2013Q4,Roscommon County Council,22
+2013Q4,South Dublin County Council,56
+2013Q4,Sligo County Council,22
+2013Q4,Tipperary County Council,48
+2013Q4,Waterford City & County Council,23
+2013Q4,Westmeath County Council,18
+2013Q4,Wicklow County Council,26
+2013Q4,Wexford County Council,61
+2013Q4,Ireland,1507
+2014Q1,Cork City Council,9
+2014Q1,Clare County Council,38
+2014Q1,Cavan County Council,25
+2014Q1,Cork County Council,91
+2014Q1,Carlow County Council,22
+2014Q1,Dublin City Council,56
+2014Q1,Dún Laoghaire Rathdown County Council,143
+2014Q1,Donegal County Council,55
+2014Q1,Fingal County Council,53
+2014Q1,Galway County Council,65
+2014Q1,Galway City Council,6
+2014Q1,Kildare County Council,58
+2014Q1,Kilkenny County Council,20
+2014Q1,Kerry County Council,40
+2014Q1,Longford County Council,17
+2014Q1,Louth County Council,27
+2014Q1,Limerick City & County Council,27
+2014Q1,Leitrim County Council,7
+2014Q1,Laois County Council,24
+2014Q1,Meath County Council,39
+2014Q1,Monaghan County Council,11
+2014Q1,Mayo County Council,35
+2014Q1,Offaly County Council,14
+2014Q1,Roscommon County Council,17
+2014Q1,South Dublin County Council,49
+2014Q1,Sligo County Council,9
+2014Q1,Tipperary County Council,28
+2014Q1,Waterford City & County Council,20
+2014Q1,Westmeath County Council,23
+2014Q1,Wicklow County Council,29
+2014Q1,Wexford County Council,37
+2014Q1,Ireland,1094
+2014Q2,Cork City Council,27
+2014Q2,Clare County Council,34
+2014Q2,Cavan County Council,22
+2014Q2,Cork County Council,113
+2014Q2,Carlow County Council,18
+2014Q2,Dublin City Council,243
+2014Q2,Dún Laoghaire Rathdown County Council,64
+2014Q2,Donegal County Council,62
+2014Q2,Fingal County Council,74
+2014Q2,Galway County Council,59
+2014Q2,Galway City Council,18
+2014Q2,Kildare County Council,65
+2014Q2,Kilkenny County Council,22
+2014Q2,Kerry County Council,42
+2014Q2,Longford County Council,8
+2014Q2,Louth County Council,29
+2014Q2,Limerick City & County Council,39
+2014Q2,Leitrim County Council,7
+2014Q2,Laois County Council,15
+2014Q2,Meath County Council,53
+2014Q2,Monaghan County Council,17
+2014Q2,Mayo County Council,50
+2014Q2,Offaly County Council,11
+2014Q2,Roscommon County Council,10
+2014Q2,South Dublin County Council,60
+2014Q2,Sligo County Council,21
+2014Q2,Tipperary County Council,33
+2014Q2,Waterford City & County Council,15
+2014Q2,Westmeath County Council,12
+2014Q2,Wicklow County Council,36
+2014Q2,Wexford County Council,39
+2014Q2,Ireland,1318
+2014Q3,Cork City Council,33
+2014Q3,Clare County Council,45
+2014Q3,Cavan County Council,23
+2014Q3,Cork County Council,111
+2014Q3,Carlow County Council,21
+2014Q3,Dublin City Council,145
+2014Q3,Dún Laoghaire Rathdown County Council,75
+2014Q3,Donegal County Council,63
+2014Q3,Fingal County Council,152
+2014Q3,Galway County Council,72
+2014Q3,Galway City Council,12
+2014Q3,Kildare County Council,75
+2014Q3,Kilkenny County Council,25
+2014Q3,Kerry County Council,44
+2014Q3,Longford County Council,15
+2014Q3,Louth County Council,46
+2014Q3,Limerick City & County Council,38
+2014Q3,Leitrim County Council,8
+2014Q3,Laois County Council,15
+2014Q3,Meath County Council,61
+2014Q3,Monaghan County Council,21
+2014Q3,Mayo County Council,45
+2014Q3,Offaly County Council,22
+2014Q3,Roscommon County Council,17
+2014Q3,South Dublin County Council,60
+2014Q3,Sligo County Council,12
+2014Q3,Tipperary County Council,34
+2014Q3,Waterford City & County Council,12
+2014Q3,Westmeath County Council,15
+2014Q3,Wicklow County Council,36
+2014Q3,Wexford County Council,51
+2014Q3,Ireland,1404
+2014Q4,Cork City Council,20
+2014Q4,Clare County Council,44
+2014Q4,Cavan County Council,32
+2014Q4,Cork County Council,157
+2014Q4,Carlow County Council,12
+2014Q4,Dublin City Council,102
+2014Q4,Dún Laoghaire Rathdown County Council,184
+2014Q4,Donegal County Council,76
+2014Q4,Fingal County Council,178
+2014Q4,Galway County Council,67
+2014Q4,Galway City Council,11
+2014Q4,Kildare County Council,102
+2014Q4,Kilkenny County Council,36
+2014Q4,Kerry County Council,52
+2014Q4,Longford County Council,14
+2014Q4,Louth County Council,44
+2014Q4,Limerick City & County Council,28
+2014Q4,Leitrim County Council,14
+2014Q4,Laois County Council,25
+2014Q4,Meath County Council,71
+2014Q4,Monaghan County Council,23
+2014Q4,Mayo County Council,51
+2014Q4,Offaly County Council,20
+2014Q4,Roscommon County Council,23
+2014Q4,South Dublin County Council,70
+2014Q4,Sligo County Council,18
+2014Q4,Tipperary County Council,38
+2014Q4,Waterford City & County Council,34
+2014Q4,Westmeath County Council,34
+2014Q4,Wicklow County Council,54
+2014Q4,Wexford County Council,68
+2014Q4,Ireland,1702
+2015Q1,Cork City Council,30
+2015Q1,Clare County Council,22
+2015Q1,Cavan County Council,17
+2015Q1,Cork County Council,108
+2015Q1,Carlow County Council,17
+2015Q1,Dublin City Council,132
+2015Q1,Dún Laoghaire Rathdown County Council,63
+2015Q1,Donegal County Council,51
+2015Q1,Fingal County Council,180
+2015Q1,Galway County Council,63
+2015Q1,Galway City Council,10
+2015Q1,Kildare County Council,107
+2015Q1,Kilkenny County Council,18
+2015Q1,Kerry County Council,30
+2015Q1,Longford County Council,6
+2015Q1,Louth County Council,67
+2015Q1,Limerick City & County Council,36
+2015Q1,Leitrim County Council,11
+2015Q1,Laois County Council,16
+2015Q1,Meath County Council,53
+2015Q1,Monaghan County Council,21
+2015Q1,Mayo County Council,36
+2015Q1,Offaly County Council,17
+2015Q1,Roscommon County Council,10
+2015Q1,South Dublin County Council,70
+2015Q1,Sligo County Council,16
+2015Q1,Tipperary County Council,36
+2015Q1,Waterford City & County Council,17
+2015Q1,Westmeath County Council,11
+2015Q1,Wicklow County Council,51
+2015Q1,Wexford County Council,49
+2015Q1,Ireland,1371
+2015Q2,Cork City Council,36
+2015Q2,Clare County Council,39
+2015Q2,Cavan County Council,12
+2015Q2,Cork County Council,141
+2015Q2,Carlow County Council,15
+2015Q2,Dublin City Council,95
+2015Q2,Dún Laoghaire Rathdown County Council,54
+2015Q2,Donegal County Council,67
+2015Q2,Fingal County Council,239
+2015Q2,Galway County Council,74
+2015Q2,Galway City Council,15
+2015Q2,Kildare County Council,145
+2015Q2,Kilkenny County Council,23
+2015Q2,Kerry County Council,40
+2015Q2,Longford County Council,19
+2015Q2,Louth County Council,27
+2015Q2,Limerick City & County Council,33
+2015Q2,Leitrim County Council,10
+2015Q2,Laois County Council,21
+2015Q2,Meath County Council,78
+2015Q2,Monaghan County Council,26
+2015Q2,Mayo County Council,44
+2015Q2,Offaly County Council,21
+2015Q2,Roscommon County Council,24
+2015Q2,South Dublin County Council,50
+2015Q2,Sligo County Council,9
+2015Q2,Tipperary County Council,38
+2015Q2,Waterford City & County Council,42
+2015Q2,Westmeath County Council,20
+2015Q2,Wicklow County Council,60
+2015Q2,Wexford County Council,53
+2015Q2,Ireland,1570
+2015Q3,Cork City Council,33
+2015Q3,Clare County Council,34
+2015Q3,Cavan County Council,24
+2015Q3,Cork County Council,162
+2015Q3,Carlow County Council,34
+2015Q3,Dublin City Council,112
+2015Q3,Dún Laoghaire Rathdown County Council,92
+2015Q3,Donegal County Council,58
+2015Q3,Fingal County Council,263
+2015Q3,Galway County Council,99
+2015Q3,Galway City Council,14
+2015Q3,Kildare County Council,163
+2015Q3,Kilkenny County Council,33
+2015Q3,Kerry County Council,57
+2015Q3,Longford County Council,13
+2015Q3,Louth County Council,30
+2015Q3,Limerick City & County Council,64
+2015Q3,Leitrim County Council,17
+2015Q3,Laois County Council,25
+2015Q3,Meath County Council,88
+2015Q3,Monaghan County Council,28
+2015Q3,Mayo County Council,65
+2015Q3,Offaly County Council,54
+2015Q3,Roscommon County Council,20
+2015Q3,South Dublin County Council,96
+2015Q3,Sligo County Council,22
+2015Q3,Tipperary County Council,44
+2015Q3,Waterford City & County Council,94
+2015Q3,Westmeath County Council,26
+2015Q3,Wicklow County Council,102
+2015Q3,Wexford County Council,67
+2015Q3,Ireland,2033
+2015Q4,Cork City Council,93
+2015Q4,Clare County Council,51
+2015Q4,Cavan County Council,38
+2015Q4,Cork County Council,175
+2015Q4,Carlow County Council,33
+2015Q4,Dublin City Council,146
+2015Q4,Dún Laoghaire Rathdown County Council,86
+2015Q4,Donegal County Council,69
+2015Q4,Fingal County Council,349
+2015Q4,Galway County Council,102
+2015Q4,Galway City Council,12
+2015Q4,Kildare County Council,162
+2015Q4,Kilkenny County Council,36
+2015Q4,Kerry County Council,65
+2015Q4,Longford County Council,12
+2015Q4,Louth County Council,47
+2015Q4,Limerick City & County Council,79
+2015Q4,Leitrim County Council,17
+2015Q4,Laois County Council,22
+2015Q4,Meath County Council,106
+2015Q4,Monaghan County Council,44
+2015Q4,Mayo County Council,51
+2015Q4,Offaly County Council,20
+2015Q4,Roscommon County Council,16
+2015Q4,South Dublin County Council,90
+2015Q4,Sligo County Council,27
+2015Q4,Tipperary County Council,53
+2015Q4,Waterford City & County Council,44
+2015Q4,Westmeath County Council,28
+2015Q4,Wicklow County Council,80
+2015Q4,Wexford County Council,92
+2015Q4,Ireland,2245
+2016Q1,Cork City Council,67
+2016Q1,Clare County Council,37
+2016Q1,Cavan County Council,20
+2016Q1,Cork County Council,129
+2016Q1,Carlow County Council,15
+2016Q1,Dublin City Council,175
+2016Q1,Dún Laoghaire Rathdown County Council,276
+2016Q1,Donegal County Council,57
+2016Q1,Fingal County Council,277
+2016Q1,Galway County Council,78
+2016Q1,Galway City Council,19
+2016Q1,Kildare County Council,119
+2016Q1,Kilkenny County Council,22
+2016Q1,Kerry County Council,42
+2016Q1,Longford County Council,15
+2016Q1,Louth County Council,37
+2016Q1,Limerick City & County Council,58
+2016Q1,Leitrim County Council,9
+2016Q1,Laois County Council,25
+2016Q1,Meath County Council,88
+2016Q1,Monaghan County Council,19
+2016Q1,Mayo County Council,40
+2016Q1,Offaly County Council,18
+2016Q1,Roscommon County Council,14
+2016Q1,South Dublin County Council,62
+2016Q1,Sligo County Council,13
+2016Q1,Tipperary County Council,34
+2016Q1,Waterford City & County Council,37
+2016Q1,Westmeath County Council,24
+2016Q1,Wicklow County Council,53
+2016Q1,Wexford County Council,57
+2016Q1,Ireland,1936
+2016Q2,Cork City Council,67
+2016Q2,Clare County Council,48
+2016Q2,Cavan County Council,47
+2016Q2,Cork County Council,161
+2016Q2,Carlow County Council,17
+2016Q2,Dublin City Council,233
+2016Q2,Dún Laoghaire Rathdown County Council,153
+2016Q2,Donegal County Council,82
+2016Q2,Fingal County Council,367
+2016Q2,Galway County Council,107
+2016Q2,Galway City Council,27
+2016Q2,Kildare County Council,152
+2016Q2,Kilkenny County Council,38
+2016Q2,Kerry County Council,67
+2016Q2,Longford County Council,15
+2016Q2,Louth County Council,58
+2016Q2,Limerick City & County Council,63
+2016Q2,Leitrim County Council,18
+2016Q2,Laois County Council,27
+2016Q2,Meath County Council,143
+2016Q2,Monaghan County Council,20
+2016Q2,Mayo County Council,49
+2016Q2,Offaly County Council,18
+2016Q2,Roscommon County Council,27
+2016Q2,South Dublin County Council,87
+2016Q2,Sligo County Council,21
+2016Q2,Tipperary County Council,43
+2016Q2,Waterford City & County Council,30
+2016Q2,Westmeath County Council,21
+2016Q2,Wicklow County Council,80
+2016Q2,Wexford County Council,82
+2016Q2,Ireland,2368
+2016Q3,Cork City Council,54
+2016Q3,Clare County Council,55
+2016Q3,Cavan County Council,43
+2016Q3,Cork County Council,197
+2016Q3,Carlow County Council,24
+2016Q3,Dublin City Council,251
+2016Q3,Dún Laoghaire Rathdown County Council,222
+2016Q3,Donegal County Council,73
+2016Q3,Fingal County Council,232
+2016Q3,Galway County Council,102
+2016Q3,Galway City Council,37
+2016Q3,Kildare County Council,141
+2016Q3,Kilkenny County Council,47
+2016Q3,Kerry County Council,78
+2016Q3,Longford County Council,13
+2016Q3,Louth County Council,39
+2016Q3,Limerick City & County Council,58
+2016Q3,Leitrim County Council,14
+2016Q3,Laois County Council,21
+2016Q3,Meath County Council,186
+2016Q3,Monaghan County Council,21
+2016Q3,Mayo County Council,67
+2016Q3,Offaly County Council,19
+2016Q3,Roscommon County Council,24
+2016Q3,South Dublin County Council,130
+2016Q3,Sligo County Council,31
+2016Q3,Tipperary County Council,47
+2016Q3,Waterford City & County Council,51
+2016Q3,Westmeath County Council,30
+2016Q3,Wicklow County Council,87
+2016Q3,Wexford County Council,56
+2016Q3,Ireland,2450
+2016Q4,Cork City Council,86
+2016Q4,Clare County Council,85
+2016Q4,Cavan County Council,35
+2016Q4,Cork County Council,181
+2016Q4,Carlow County Council,26
+2016Q4,Dublin City Council,223
+2016Q4,Dún Laoghaire Rathdown County Council,317
+2016Q4,Donegal County Council,72
+2016Q4,Fingal County Council,355
+2016Q4,Galway County Council,101
+2016Q4,Galway City Council,30
+2016Q4,Kildare County Council,219
+2016Q4,Kilkenny County Council,47
+2016Q4,Kerry County Council,62
+2016Q4,Longford County Council,16
+2016Q4,Louth County Council,65
+2016Q4,Limerick City & County Council,85
+2016Q4,Leitrim County Council,17
+2016Q4,Laois County Council,27
+2016Q4,Meath County Council,182
+2016Q4,Monaghan County Council,28
+2016Q4,Mayo County Council,89
+2016Q4,Offaly County Council,30
+2016Q4,Roscommon County Council,17
+2016Q4,South Dublin County Council,191
+2016Q4,Sligo County Council,22
+2016Q4,Tipperary County Council,34
+2016Q4,Waterford City & County Council,96
+2016Q4,Westmeath County Council,30
+2016Q4,Wicklow County Council,132
+2016Q4,Wexford County Council,66
+2016Q4,Ireland,2966
+2017Q1,Cork City Council,95
+2017Q1,Clare County Council,58
+2017Q1,Cavan County Council,35
+2017Q1,Cork County Council,186
+2017Q1,Carlow County Council,16
+2017Q1,Dublin City Council,220
+2017Q1,Dún Laoghaire Rathdown County Council,374
+2017Q1,Donegal County Council,75
+2017Q1,Fingal County Council,291
+2017Q1,Galway County Council,111
+2017Q1,Galway City Council,36
+2017Q1,Kildare County Council,193
+2017Q1,Kilkenny County Council,42
+2017Q1,Kerry County Council,54
+2017Q1,Longford County Council,9
+2017Q1,Louth County Council,75
+2017Q1,Limerick City & County Council,76
+2017Q1,Leitrim County Council,13
+2017Q1,Laois County Council,28
+2017Q1,Meath County Council,176
+2017Q1,Monaghan County Council,22
+2017Q1,Mayo County Council,37
+2017Q1,Offaly County Council,30
+2017Q1,Roscommon County Council,17
+2017Q1,South Dublin County Council,149
+2017Q1,Sligo County Council,20
+2017Q1,Tipperary County Council,33
+2017Q1,Waterford City & County Council,59
+2017Q1,Westmeath County Council,22
+2017Q1,Wicklow County Council,99
+2017Q1,Wexford County Council,89
+2017Q1,Ireland,2740
+2017Q2,Cork City Council,76
+2017Q2,Clare County Council,49
+2017Q2,Cavan County Council,38
+2017Q2,Cork County Council,238
+2017Q2,Carlow County Council,26
+2017Q2,Dublin City Council,318
+2017Q2,Dún Laoghaire Rathdown County Council,346
+2017Q2,Donegal County Council,93
+2017Q2,Fingal County Council,343
+2017Q2,Galway County Council,102
+2017Q2,Galway City Council,37
+2017Q2,Kildare County Council,215
+2017Q2,Kilkenny County Council,38
+2017Q2,Kerry County Council,79
+2017Q2,Longford County Council,18
+2017Q2,Louth County Council,62
+2017Q2,Limerick City & County Council,88
+2017Q2,Leitrim County Council,22
+2017Q2,Laois County Council,26
+2017Q2,Meath County Council,229
+2017Q2,Monaghan County Council,38
+2017Q2,Mayo County Council,72
+2017Q2,Offaly County Council,34
+2017Q2,Roscommon County Council,18
+2017Q2,South Dublin County Council,248
+2017Q2,Sligo County Council,24
+2017Q2,Tipperary County Council,47
+2017Q2,Waterford City & County Council,72
+2017Q2,Westmeath County Council,29
+2017Q2,Wicklow County Council,127
+2017Q2,Wexford County Council,81
+2017Q2,Ireland,3233
+2017Q3,Cork City Council,88
+2017Q3,Clare County Council,84
+2017Q3,Cavan County Council,27
+2017Q3,Cork County Council,237
+2017Q3,Carlow County Council,29
+2017Q3,Dublin City Council,525
+2017Q3,Dún Laoghaire Rathdown County Council,179
+2017Q3,Donegal County Council,95
+2017Q3,Fingal County Council,568
+2017Q3,Galway County Council,116
+2017Q3,Galway City Council,42
+2017Q3,Kildare County Council,260
+2017Q3,Kilkenny County Council,56
+2017Q3,Kerry County Council,84
+2017Q3,Longford County Council,23
+2017Q3,Louth County Council,114
+2017Q3,Limerick City & County Council,95
+2017Q3,Leitrim County Council,23
+2017Q3,Laois County Council,24
+2017Q3,Meath County Council,281
+2017Q3,Monaghan County Council,39
+2017Q3,Mayo County Council,59
+2017Q3,Offaly County Council,36
+2017Q3,Roscommon County Council,24
+2017Q3,South Dublin County Council,235
+2017Q3,Sligo County Council,33
+2017Q3,Tipperary County Council,45
+2017Q3,Waterford City & County Council,51
+2017Q3,Westmeath County Council,41
+2017Q3,Wicklow County Council,116
+2017Q3,Wexford County Council,86
+2017Q3,Ireland,3715
+2017Q4,Cork City Council,140
+2017Q4,Clare County Council,61
+2017Q4,Cavan County Council,38
+2017Q4,Cork County Council,312
+2017Q4,Carlow County Council,27
+2017Q4,Dublin City Council,485
+2017Q4,Dún Laoghaire Rathdown County Council,287
+2017Q4,Donegal County Council,99
+2017Q4,Fingal County Council,622
+2017Q4,Galway County Council,154
+2017Q4,Galway City Council,31
+2017Q4,Kildare County Council,316
+2017Q4,Kilkenny County Council,58
+2017Q4,Kerry County Council,86
+2017Q4,Longford County Council,25
+2017Q4,Louth County Council,120
+2017Q4,Limerick City & County Council,209
+2017Q4,Leitrim County Council,17
+2017Q4,Laois County Council,39
+2017Q4,Meath County Council,402
+2017Q4,Monaghan County Council,49
+2017Q4,Mayo County Council,72
+2017Q4,Offaly County Council,32
+2017Q4,Roscommon County Council,41
+2017Q4,South Dublin County Council,347
+2017Q4,Sligo County Council,47
+2017Q4,Tipperary County Council,57
+2017Q4,Waterford City & County Council,95
+2017Q4,Westmeath County Council,40
+2017Q4,Wicklow County Council,136
+2017Q4,Wexford County Council,86
+2017Q4,Ireland,4530
+2018Q1,Cork City Council,120
+2018Q1,Clare County Council,55
+2018Q1,Cavan County Council,35
+2018Q1,Cork County Council,223
+2018Q1,Carlow County Council,47
+2018Q1,Dublin City Council,328
+2018Q1,Dún Laoghaire Rathdown County Council,212
+2018Q1,Donegal County Council,86
+2018Q1,Fingal County Council,410
+2018Q1,Galway County Council,112
+2018Q1,Galway City Council,30
+2018Q1,Kildare County Council,246
+2018Q1,Kilkenny County Council,29
+2018Q1,Kerry County Council,92
+2018Q1,Longford County Council,14
+2018Q1,Louth County Council,125
+2018Q1,Limerick City & County Council,125
+2018Q1,Leitrim County Council,14
+2018Q1,Laois County Council,34
+2018Q1,Meath County Council,292
+2018Q1,Monaghan County Council,24
+2018Q1,Mayo County Council,69
+2018Q1,Offaly County Council,26
+2018Q1,Roscommon County Council,30
+2018Q1,South Dublin County Council,242
+2018Q1,Sligo County Council,31
+2018Q1,Tipperary County Council,38
+2018Q1,Waterford City & County Council,67
+2018Q1,Westmeath County Council,33
+2018Q1,Wicklow County Council,138
+2018Q1,Wexford County Council,103
+2018Q1,Ireland,3430
+2018Q2,Cork City Council,116
+2018Q2,Clare County Council,53
+2018Q2,Cavan County Council,39
+2018Q2,Cork County Council,324
+2018Q2,Carlow County Council,44
+2018Q2,Dublin City Council,308
+2018Q2,Dún Laoghaire Rathdown County Council,348
+2018Q2,Donegal County Council,90
+2018Q2,Fingal County Council,665
+2018Q2,Galway County Council,131
+2018Q2,Galway City Council,41
+2018Q2,Kildare County Council,271
+2018Q2,Kilkenny County Council,51
+2018Q2,Kerry County Council,79
+2018Q2,Longford County Council,15
+2018Q2,Louth County Council,148
+2018Q2,Limerick City & County Council,137
+2018Q2,Leitrim County Council,13
+2018Q2,Laois County Council,91
+2018Q2,Meath County Council,339
+2018Q2,Monaghan County Council,41
+2018Q2,Mayo County Council,70
+2018Q2,Offaly County Council,20
+2018Q2,Roscommon County Council,31
+2018Q2,South Dublin County Council,466
+2018Q2,Sligo County Council,36
+2018Q2,Tipperary County Council,44
+2018Q2,Waterford City & County Council,78
+2018Q2,Westmeath County Council,27
+2018Q2,Wicklow County Council,120
+2018Q2,Wexford County Council,115
+2018Q2,Ireland,4351
+2018Q3,Cork City Council,156
+2018Q3,Clare County Council,75
+2018Q3,Cavan County Council,37
+2018Q3,Cork County Council,291
+2018Q3,Carlow County Council,40
+2018Q3,Dublin City Council,534
+2018Q3,Dún Laoghaire Rathdown County Council,367
+2018Q3,Donegal County Council,124
+2018Q3,Fingal County Council,514
+2018Q3,Galway County Council,122
+2018Q3,Galway City Council,26
+2018Q3,Kildare County Council,326
+2018Q3,Kilkenny County Council,52
+2018Q3,Kerry County Council,117
+2018Q3,Longford County Council,11
+2018Q3,Louth County Council,134
+2018Q3,Limerick City & County Council,109
+2018Q3,Leitrim County Council,18
+2018Q3,Laois County Council,52
+2018Q3,Meath County Council,394
+2018Q3,Monaghan County Council,32
+2018Q3,Mayo County Council,81
+2018Q3,Offaly County Council,23
+2018Q3,Roscommon County Council,37
+2018Q3,South Dublin County Council,429
+2018Q3,Sligo County Council,44
+2018Q3,Tipperary County Council,40
+2018Q3,Waterford City & County Council,106
+2018Q3,Westmeath County Council,31
+2018Q3,Wicklow County Council,125
+2018Q3,Wexford County Council,147
+2018Q3,Ireland,4594
+2018Q4,Cork City Council,197
+2018Q4,Clare County Council,56
+2018Q4,Cavan County Council,47
+2018Q4,Cork County Council,308
+2018Q4,Carlow County Council,97
+2018Q4,Dublin City Council,634
+2018Q4,Dún Laoghaire Rathdown County Council,356
+2018Q4,Donegal County Council,131
+2018Q4,Fingal County Council,510
+2018Q4,Galway County Council,167
+2018Q4,Galway City Council,37
+2018Q4,Kildare County Council,381
+2018Q4,Kilkenny County Council,85
+2018Q4,Kerry County Council,98
+2018Q4,Longford County Council,25
+2018Q4,Louth County Council,184
+2018Q4,Limerick City & County Council,132
+2018Q4,Leitrim County Council,15
+2018Q4,Laois County Council,52
+2018Q4,Meath County Council,480
+2018Q4,Monaghan County Council,32
+2018Q4,Mayo County Council,94
+2018Q4,Offaly County Council,36
+2018Q4,Roscommon County Council,47
+2018Q4,South Dublin County Council,513
+2018Q4,Sligo County Council,55
+2018Q4,Tipperary County Council,70
+2018Q4,Waterford City & County Council,162
+2018Q4,Westmeath County Council,76
+2018Q4,Wicklow County Council,202
+2018Q4,Wexford County Council,123
+2018Q4,Ireland,5402
+2019Q1,Cork City Council,150
+2019Q1,Clare County Council,56
+2019Q1,Cavan County Council,31
+2019Q1,Cork County Council,275
+2019Q1,Carlow County Council,41
+2019Q1,Dublin City Council,518
+2019Q1,Dún Laoghaire Rathdown County Council,199
+2019Q1,Donegal County Council,86
+2019Q1,Fingal County Council,353
+2019Q1,Galway County Council,144
+2019Q1,Galway City Council,30
+2019Q1,Kildare County Council,395
+2019Q1,Kilkenny County Council,54
+2019Q1,Kerry County Council,80
+2019Q1,Longford County Council,39
+2019Q1,Louth County Council,171
+2019Q1,Limerick City & County Council,87
+2019Q1,Leitrim County Council,11
+2019Q1,Laois County Council,33
+2019Q1,Meath County Council,294
+2019Q1,Monaghan County Council,62
+2019Q1,Mayo County Council,96
+2019Q1,Offaly County Council,40
+2019Q1,Roscommon County Council,39
+2019Q1,South Dublin County Council,383
+2019Q1,Sligo County Council,11
+2019Q1,Tipperary County Council,72
+2019Q1,Waterford City & County Council,76
+2019Q1,Westmeath County Council,52
+2019Q1,Wicklow County Council,208
+2019Q1,Wexford County Council,135
+2019Q1,Ireland,4221
+2019Q2,Cork City Council,153
+2019Q2,Clare County Council,120
+2019Q2,Cavan County Council,32
+2019Q2,Cork County Council,379
+2019Q2,Carlow County Council,41
+2019Q2,Dublin City Council,403
+2019Q2,Dún Laoghaire Rathdown County Council,197
+2019Q2,Donegal County Council,110
+2019Q2,Fingal County Council,497
+2019Q2,Galway County Council,197
+2019Q2,Galway City Council,41
+2019Q2,Kildare County Council,394
+2019Q2,Kilkenny County Council,48
+2019Q2,Kerry County Council,102
+2019Q2,Longford County Council,15
+2019Q2,Louth County Council,135
+2019Q2,Limerick City & County Council,163
+2019Q2,Leitrim County Council,11
+2019Q2,Laois County Council,48
+2019Q2,Meath County Council,468
+2019Q2,Monaghan County Council,57
+2019Q2,Mayo County Council,81
+2019Q2,Offaly County Council,37
+2019Q2,Roscommon County Council,34
+2019Q2,South Dublin County Council,358
+2019Q2,Sligo County Council,39
+2019Q2,Tipperary County Council,79
+2019Q2,Waterford City & County Council,84
+2019Q2,Westmeath County Council,59
+2019Q2,Wicklow County Council,233
+2019Q2,Wexford County Council,174
+2019Q2,Ireland,4789
+2019Q3,Cork City Council,143
+2019Q3,Clare County Council,102
+2019Q3,Cavan County Council,38
+2019Q3,Cork County Council,285
+2019Q3,Carlow County Council,39
+2019Q3,Dublin City Council,370
+2019Q3,Dún Laoghaire Rathdown County Council,488
+2019Q3,Donegal County Council,133
+2019Q3,Fingal County Council,684
+2019Q3,Galway County Council,199
+2019Q3,Galway City Council,92
+2019Q3,Kildare County Council,485
+2019Q3,Kilkenny County Council,93
+2019Q3,Kerry County Council,115
+2019Q3,Longford County Council,28
+2019Q3,Louth County Council,157
+2019Q3,Limerick City & County Council,125
+2019Q3,Leitrim County Council,10
+2019Q3,Laois County Council,82
+2019Q3,Meath County Council,470
+2019Q3,Monaghan County Council,98
+2019Q3,Mayo County Council,93
+2019Q3,Offaly County Council,51
+2019Q3,Roscommon County Council,33
+2019Q3,South Dublin County Council,393
+2019Q3,Sligo County Council,36
+2019Q3,Tipperary County Council,82
+2019Q3,Waterford City & County Council,142
+2019Q3,Westmeath County Council,61
+2019Q3,Wicklow County Council,351
+2019Q3,Wexford County Council,123
+2019Q3,Ireland,5601
+2019Q4,Cork City Council,278
+2019Q4,Clare County Council,108
+2019Q4,Cavan County Council,36
+2019Q4,Cork County Council,472
+2019Q4,Carlow County Council,73
+2019Q4,Dublin City Council,488
+2019Q4,Dún Laoghaire Rathdown County Council,254
+2019Q4,Donegal County Council,101
+2019Q4,Fingal County Council,783
+2019Q4,Galway County Council,249
+2019Q4,Galway City Council,93
+2019Q4,Kildare County Council,623
+2019Q4,Kilkenny County Council,94
+2019Q4,Kerry County Council,146
+2019Q4,Longford County Council,50
+2019Q4,Louth County Council,203
+2019Q4,Limerick City & County Council,177
+2019Q4,Leitrim County Council,7
+2019Q4,Laois County Council,77
+2019Q4,Meath County Council,404
+2019Q4,Monaghan County Council,63
+2019Q4,Mayo County Council,167
+2019Q4,Offaly County Council,99
+2019Q4,Roscommon County Council,47
+2019Q4,South Dublin County Council,523
+2019Q4,Sligo County Council,27
+2019Q4,Tipperary County Council,76
+2019Q4,Waterford City & County Council,139
+2019Q4,Westmeath County Council,70
+2019Q4,Wicklow County Council,322
+2019Q4,Wexford County Council,153
+2019Q4,Ireland,6402
+2020Q1,Cork City Council,245
+2020Q1,Clare County Council,76
+2020Q1,Cavan County Council,37
+2020Q1,Cork County Council,354
+2020Q1,Carlow County Council,25
+2020Q1,Dublin City Council,655
+2020Q1,Dún Laoghaire Rathdown County Council,249
+2020Q1,Donegal County Council,120
+2020Q1,Fingal County Council,413
+2020Q1,Galway County Council,192
+2020Q1,Galway City Council,57
+2020Q1,Kildare County Council,328
+2020Q1,Kilkenny County Council,112
+2020Q1,Kerry County Council,85
+2020Q1,Longford County Council,19
+2020Q1,Louth County Council,115
+2020Q1,Limerick City & County Council,127
+2020Q1,Leitrim County Council,5
+2020Q1,Laois County Council,65
+2020Q1,Meath County Council,381
+2020Q1,Monaghan County Council,44
+2020Q1,Mayo County Council,120
+2020Q1,Offaly County Council,45
+2020Q1,Roscommon County Council,28
+2020Q1,South Dublin County Council,315
+2020Q1,Sligo County Council,74
+2020Q1,Tipperary County Council,68
+2020Q1,Waterford City & County Council,130
+2020Q1,Westmeath County Council,82
+2020Q1,Wicklow County Council,222
+2020Q1,Wexford County Council,140
+2020Q1,Ireland,4928
+2020Q2,Cork City Council,140
+2020Q2,Clare County Council,70
+2020Q2,Cavan County Council,30
+2020Q2,Cork County Council,192
+2020Q2,Carlow County Council,46
+2020Q2,Dublin City Council,252
+2020Q2,Dún Laoghaire Rathdown County Council,102
+2020Q2,Donegal County Council,98
+2020Q2,Fingal County Council,308
+2020Q2,Galway County Council,122
+2020Q2,Galway City Council,31
+2020Q2,Kildare County Council,279
+2020Q2,Kilkenny County Council,67
+2020Q2,Kerry County Council,55
+2020Q2,Longford County Council,17
+2020Q2,Louth County Council,190
+2020Q2,Limerick City & County Council,64
+2020Q2,Leitrim County Council,5
+2020Q2,Laois County Council,62
+2020Q2,Meath County Council,302
+2020Q2,Monaghan County Council,33
+2020Q2,Mayo County Council,53
+2020Q2,Offaly County Council,25
+2020Q2,Roscommon County Council,25
+2020Q2,South Dublin County Council,166
+2020Q2,Sligo County Council,11
+2020Q2,Tipperary County Council,60
+2020Q2,Waterford City & County Council,83
+2020Q2,Westmeath County Council,55
+2020Q2,Wicklow County Council,169
+2020Q2,Wexford County Council,110
+2020Q2,Ireland,3222
+2020Q3,Cork City Council,323
+2020Q3,Clare County Council,112
+2020Q3,Cavan County Council,63
+2020Q3,Cork County Council,404
+2020Q3,Carlow County Council,66
+2020Q3,Dublin City Council,385
+2020Q3,Dún Laoghaire Rathdown County Council,198
+2020Q3,Donegal County Council,131
+2020Q3,Fingal County Council,293
+2020Q3,Galway County Council,196
+2020Q3,Galway City Council,47
+2020Q3,Kildare County Council,493
+2020Q3,Kilkenny County Council,87
+2020Q3,Kerry County Council,181
+2020Q3,Longford County Council,31
+2020Q3,Louth County Council,147
+2020Q3,Limerick City & County Council,137
+2020Q3,Leitrim County Council,12
+2020Q3,Laois County Council,80
+2020Q3,Meath County Council,387
+2020Q3,Monaghan County Council,59
+2020Q3,Mayo County Council,130
+2020Q3,Offaly County Council,43
+2020Q3,Roscommon County Council,45
+2020Q3,South Dublin County Council,218
+2020Q3,Sligo County Council,51
+2020Q3,Tipperary County Council,87
+2020Q3,Waterford City & County Council,124
+2020Q3,Westmeath County Council,59
+2020Q3,Wicklow County Council,277
+2020Q3,Wexford County Council,160
+2020Q3,Ireland,5026
+2020Q4,Cork City Council,316
+2020Q4,Clare County Council,132
+2020Q4,Cavan County Council,66
+2020Q4,Cork County Council,475
+2020Q4,Carlow County Council,63
+2020Q4,Dublin City Council,908
+2020Q4,Dún Laoghaire Rathdown County Council,273
+2020Q4,Donegal County Council,225
+2020Q4,Fingal County Council,372
+2020Q4,Galway County Council,336
+2020Q4,Galway City Council,64
+2020Q4,Kildare County Council,561
+2020Q4,Kilkenny County Council,117
+2020Q4,Kerry County Council,247
+2020Q4,Longford County Council,34
+2020Q4,Louth County Council,172
+2020Q4,Limerick City & County Council,180
+2020Q4,Leitrim County Council,17
+2020Q4,Laois County Council,132
+2020Q4,Meath County Council,444
+2020Q4,Monaghan County Council,77
+2020Q4,Mayo County Council,109
+2020Q4,Offaly County Council,85
+2020Q4,Roscommon County Council,61
+2020Q4,South Dublin County Council,923
+2020Q4,Sligo County Council,37
+2020Q4,Tipperary County Council,84
+2020Q4,Waterford City & County Council,126
+2020Q4,Westmeath County Council,91
+2020Q4,Wicklow County Council,370
+2020Q4,Wexford County Council,210
+2020Q4,Ireland,7307
+2021Q1,Cork City Council,194
+2021Q1,Clare County Council,60
+2021Q1,Cavan County Council,53
+2021Q1,Cork County Council,265
+2021Q1,Carlow County Council,35
+2021Q1,Dublin City Council,365
+2021Q1,Dún Laoghaire Rathdown County Council,116
+2021Q1,Donegal County Council,83
+2021Q1,Fingal County Council,312
+2021Q1,Galway County Council,198
+2021Q1,Galway City Council,134
+2021Q1,Kildare County Council,319
+2021Q1,Kilkenny County Council,59
+2021Q1,Kerry County Council,130
+2021Q1,Longford County Council,23
+2021Q1,Louth County Council,174
+2021Q1,Limerick City & County Council,125
+2021Q1,Leitrim County Council,12
+2021Q1,Laois County Council,132
+2021Q1,Meath County Council,235
+2021Q1,Monaghan County Council,47
+2021Q1,Mayo County Council,65
+2021Q1,Offaly County Council,50
+2021Q1,Roscommon County Council,55
+2021Q1,South Dublin County Council,212
+2021Q1,Sligo County Council,24
+2021Q1,Tipperary County Council,58
+2021Q1,Waterford City & County Council,75
+2021Q1,Westmeath County Council,95
+2021Q1,Wicklow County Council,134
+2021Q1,Wexford County Council,117
+2021Q1,Ireland,3956
+2021Q2,Cork City Council,154
+2021Q2,Clare County Council,119
+2021Q2,Cavan County Council,59
+2021Q2,Cork County Council,407
+2021Q2,Carlow County Council,79
+2021Q2,Dublin City Council,392
+2021Q2,Dún Laoghaire Rathdown County Council,321
+2021Q2,Donegal County Council,123
+2021Q2,Fingal County Council,519
+2021Q2,Galway County Council,153
+2021Q2,Galway City Council,88
+2021Q2,Kildare County Council,484
+2021Q2,Kilkenny County Council,107
+2021Q2,Kerry County Council,99
+2021Q2,Longford County Council,24
+2021Q2,Louth County Council,165
+2021Q2,Limerick City & County Council,137
+2021Q2,Leitrim County Council,26
+2021Q2,Laois County Council,83
+2021Q2,Meath County Council,244
+2021Q2,Monaghan County Council,54
+2021Q2,Mayo County Council,98
+2021Q2,Offaly County Council,49
+2021Q2,Roscommon County Council,61
+2021Q2,South Dublin County Council,288
+2021Q2,Sligo County Council,30
+2021Q2,Tipperary County Council,69
+2021Q2,Waterford City & County Council,128
+2021Q2,Westmeath County Council,66
+2021Q2,Wicklow County Council,148
+2021Q2,Wexford County Council,183
+2021Q2,Ireland,4957
+2021Q3,Cork City Council,150
+2021Q3,Clare County Council,87
+2021Q3,Cavan County Council,42
+2021Q3,Cork County Council,396
+2021Q3,Carlow County Council,44
+2021Q3,Dublin City Council,371
+2021Q3,Dún Laoghaire Rathdown County Council,323
+2021Q3,Donegal County Council,109
+2021Q3,Fingal County Council,394
+2021Q3,Galway County Council,194
+2021Q3,Galway City Council,48
+2021Q3,Kildare County Council,543
+2021Q3,Kilkenny County Council,75
+2021Q3,Kerry County Council,109
+2021Q3,Longford County Council,17
+2021Q3,Louth County Council,158
+2021Q3,Limerick City & County Council,145
+2021Q3,Leitrim County Council,25
+2021Q3,Laois County Council,110
+2021Q3,Meath County Council,260
+2021Q3,Monaghan County Council,34
+2021Q3,Mayo County Council,86
+2021Q3,Offaly County Council,60
+2021Q3,Roscommon County Council,56
+2021Q3,South Dublin County Council,140
+2021Q3,Sligo County Council,42
+2021Q3,Tipperary County Council,60
+2021Q3,Waterford City & County Council,138
+2021Q3,Westmeath County Council,40
+2021Q3,Wicklow County Council,228
+2021Q3,Wexford County Council,138
+2021Q3,Ireland,4622
+2021Q4,Cork City Council,241
+2021Q4,Clare County Council,143
+2021Q4,Cavan County Council,41
+2021Q4,Cork County Council,410
+2021Q4,Carlow County Council,94
+2021Q4,Dublin City Council,948
+2021Q4,Dún Laoghaire Rathdown County Council,605
+2021Q4,Donegal County Council,162
+2021Q4,Fingal County Council,635
+2021Q4,Galway County Council,200
+2021Q4,Galway City Council,32
+2021Q4,Kildare County Council,687
+2021Q4,Kilkenny County Council,84
+2021Q4,Kerry County Council,103
+2021Q4,Longford County Council,60
+2021Q4,Louth County Council,167
+2021Q4,Limerick City & County Council,190
+2021Q4,Leitrim County Council,21
+2021Q4,Laois County Council,66
+2021Q4,Meath County Council,529
+2021Q4,Monaghan County Council,66
+2021Q4,Mayo County Council,121
+2021Q4,Offaly County Council,87
+2021Q4,Roscommon County Council,37
+2021Q4,South Dublin County Council,302
+2021Q4,Sligo County Council,48
+2021Q4,Tipperary County Council,118
+2021Q4,Waterford City & County Council,179
+2021Q4,Westmeath County Council,41
+2021Q4,Wicklow County Council,237
+2021Q4,Wexford County Council,254
+2021Q4,Ireland,6908
+2022Q1,Cork City Council,149
+2022Q1,Clare County Council,143
+2022Q1,Cavan County Council,43
+2022Q1,Cork County Council,345
+2022Q1,Carlow County Council,60
+2022Q1,Dublin City Council,973
+2022Q1,Dún Laoghaire Rathdown County Council,581
+2022Q1,Donegal County Council,127
+2022Q1,Fingal County Council,347
+2022Q1,Galway County Council,172
+2022Q1,Galway City Council,18
+2022Q1,Kildare County Council,308
+2022Q1,Kilkenny County Council,58
+2022Q1,Kerry County Council,133
+2022Q1,Longford County Council,26
+2022Q1,Louth County Council,199
+2022Q1,Limerick City & County Council,150
+2022Q1,Leitrim County Council,9
+2022Q1,Laois County Council,76
+2022Q1,Meath County Council,276
+2022Q1,Monaghan County Council,56
+2022Q1,Mayo County Council,98
+2022Q1,Offaly County Council,138
+2022Q1,Roscommon County Council,41
+2022Q1,South Dublin County Council,243
+2022Q1,Sligo County Council,36
+2022Q1,Tipperary County Council,79
+2022Q1,Waterford City & County Council,155
+2022Q1,Westmeath County Council,69
+2022Q1,Wicklow County Council,268
+2022Q1,Wexford County Council,217
+2022Q1,Ireland,5593
+2022Q2,Cork City Council,363
+2022Q2,Clare County Council,165
+2022Q2,Cavan County Council,80
+2022Q2,Cork County Council,485
+2022Q2,Carlow County Council,51
+2022Q2,Dublin City Council,1021
+2022Q2,Dún Laoghaire Rathdown County Council,668
+2022Q2,Donegal County Council,155
+2022Q2,Fingal County Council,592
+2022Q2,Galway County Council,231
+2022Q2,Galway City Council,140
+2022Q2,Kildare County Council,566
+2022Q2,Kilkenny County Council,146
+2022Q2,Kerry County Council,213
+2022Q2,Longford County Council,20
+2022Q2,Louth County Council,200
+2022Q2,Limerick City & County Council,211
+2022Q2,Leitrim County Council,13
+2022Q2,Laois County Council,152
+2022Q2,Meath County Council,537
+2022Q2,Monaghan County Council,98
+2022Q2,Mayo County Council,114
+2022Q2,Offaly County Council,87
+2022Q2,Roscommon County Council,27
+2022Q2,South Dublin County Council,425
+2022Q2,Sligo County Council,47
+2022Q2,Tipperary County Council,106
+2022Q2,Waterford City & County Council,93
+2022Q2,Westmeath County Council,91
+2022Q2,Wicklow County Council,313
+2022Q2,Wexford County Council,168
+2022Q2,Ireland,7578
+2022Q3,Cork City Council,330
+2022Q3,Clare County Council,125
+2022Q3,Cavan County Council,57
+2022Q3,Cork County Council,481
+2022Q3,Carlow County Council,54
+2022Q3,Dublin City Council,1215
+2022Q3,Dún Laoghaire Rathdown County Council,377
+2022Q3,Donegal County Council,167
+2022Q3,Fingal County Council,560
+2022Q3,Galway County Council,224
+2022Q3,Galway City Council,159
+2022Q3,Kildare County Council,748
+2022Q3,Kilkenny County Council,75
+2022Q3,Kerry County Council,138
+2022Q3,Longford County Council,50
+2022Q3,Louth County Council,191
+2022Q3,Limerick City & County Council,190
+2022Q3,Leitrim County Council,23
+2022Q3,Laois County Council,79
+2022Q3,Meath County Council,390
+2022Q3,Monaghan County Council,63
+2022Q3,Mayo County Council,118
+2022Q3,Offaly County Council,62
+2022Q3,Roscommon County Council,42
+2022Q3,South Dublin County Council,457
+2022Q3,Sligo County Council,60
+2022Q3,Tipperary County Council,66
+2022Q3,Waterford City & County Council,107
+2022Q3,Westmeath County Council,147
+2022Q3,Wicklow County Council,326
+2022Q3,Wexford County Council,281
+2022Q3,Ireland,7362
+2022Q4,Cork City Council,352
+2022Q4,Clare County Council,123
+2022Q4,Cavan County Council,71
+2022Q4,Cork County Council,555
+2022Q4,Carlow County Council,66
+2022Q4,Dublin City Council,662
+2022Q4,Dún Laoghaire Rathdown County Council,1080
+2022Q4,Donegal County Council,199
+2022Q4,Fingal County Council,532
+2022Q4,Galway County Council,268
+2022Q4,Galway City Council,95
+2022Q4,Kildare County Council,1002
+2022Q4,Kilkenny County Council,142
+2022Q4,Kerry County Council,127
+2022Q4,Longford County Council,27
+2022Q4,Louth County Council,199
+2022Q4,Limerick City & County Council,210
+2022Q4,Leitrim County Council,23
+2022Q4,Laois County Council,205
+2022Q4,Meath County Council,648
+2022Q4,Monaghan County Council,118
+2022Q4,Mayo County Council,120
+2022Q4,Offaly County Council,122
+2022Q4,Roscommon County Council,67
+2022Q4,South Dublin County Council,622
+2022Q4,Sligo County Council,68
+2022Q4,Tipperary County Council,165
+2022Q4,Waterford City & County Council,198
+2022Q4,Westmeath County Council,96
+2022Q4,Wicklow County Council,631
+2022Q4,Wexford County Council,283
+2022Q4,Ireland,9076
+2023Q1,Cork City Council,260
+2023Q1,Clare County Council,102
+2023Q1,Cavan County Council,55
+2023Q1,Cork County Council,473
+2023Q1,Carlow County Council,41
+2023Q1,Dublin City Council,506
+2023Q1,Dún Laoghaire Rathdown County Council,879
+2023Q1,Donegal County Council,138
+2023Q1,Fingal County Council,407
+2023Q1,Galway County Council,184
+2023Q1,Galway City Council,93
+2023Q1,Kildare County Council,599
+2023Q1,Kilkenny County Council,78
+2023Q1,Kerry County Council,116
+2023Q1,Longford County Council,17
+2023Q1,Louth County Council,169
+2023Q1,Limerick City & County Council,205
+2023Q1,Leitrim County Council,37
+2023Q1,Laois County Council,109
+2023Q1,Meath County Council,280
+2023Q1,Monaghan County Council,66
+2023Q1,Mayo County Council,112
+2023Q1,Offaly County Council,103
+2023Q1,Roscommon County Council,37
+2023Q1,South Dublin County Council,716
+2023Q1,Sligo County Council,43
+2023Q1,Tipperary County Council,119
+2023Q1,Waterford City & County Council,132
+2023Q1,Westmeath County Council,52
+2023Q1,Wicklow County Council,268
+2023Q1,Wexford County Council,228
+2023Q1,Ireland,6624
+2023Q2,Cork City Council,303
+2023Q2,Clare County Council,83
+2023Q2,Cavan County Council,42
+2023Q2,Cork County Council,525
+2023Q2,Carlow County Council,54
+2023Q2,Dublin City Council,522
+2023Q2,Dún Laoghaire Rathdown County Council,808
+2023Q2,Donegal County Council,165
+2023Q2,Fingal County Council,550
+2023Q2,Galway County Council,269
+2023Q2,Galway City Council,74
+2023Q2,Kildare County Council,757
+2023Q2,Kilkenny County Council,94
+2023Q2,Kerry County Council,188
+2023Q2,Longford County Council,18
+2023Q2,Louth County Council,195
+2023Q2,Limerick City & County Council,147
+2023Q2,Leitrim County Council,21
+2023Q2,Laois County Council,226
+2023Q2,Meath County Council,404
+2023Q2,Monaghan County Council,52
+2023Q2,Mayo County Council,139
+2023Q2,Offaly County Council,95
+2023Q2,Roscommon County Council,47
+2023Q2,South Dublin County Council,467
+2023Q2,Sligo County Council,79
+2023Q2,Tipperary County Council,116
+2023Q2,Waterford City & County Council,167
+2023Q2,Westmeath County Council,61
+2023Q2,Wicklow County Council,347
+2023Q2,Wexford County Council,237
+2023Q2,Ireland,7252
+2023Q3,Cork City Council,156
+2023Q3,Clare County Council,95
+2023Q3,Cavan County Council,92
+2023Q3,Cork County Council,538
+2023Q3,Carlow County Council,55
+2023Q3,Dublin City Council,888
+2023Q3,Dún Laoghaire Rathdown County Council,636
+2023Q3,Donegal County Council,189
+2023Q3,Fingal County Council,773
+2023Q3,Galway County Council,283
+2023Q3,Galway City Council,110
+2023Q3,Kildare County Council,576
+2023Q3,Kilkenny County Council,125
+2023Q3,Kerry County Council,140
+2023Q3,Longford County Council,29
+2023Q3,Louth County Council,271
+2023Q3,Limerick City & County Council,194
+2023Q3,Leitrim County Council,17
+2023Q3,Laois County Council,167
+2023Q3,Meath County Council,402
+2023Q3,Monaghan County Council,62
+2023Q3,Mayo County Council,125
+2023Q3,Offaly County Council,120
+2023Q3,Roscommon County Council,40
+2023Q3,South Dublin County Council,1263
+2023Q3,Sligo County Council,64
+2023Q3,Tipperary County Council,139
+2023Q3,Waterford City & County Council,116
+2023Q3,Westmeath County Council,109
+2023Q3,Wicklow County Council,411
+2023Q3,Wexford County Council,202
+2023Q3,Ireland,8387
+2023Q4,Cork City Council,319
+2023Q4,Clare County Council,123
+2023Q4,Cavan County Council,70
+2023Q4,Cork County Council,521
+2023Q4,Carlow County Council,89
+2023Q4,Dublin City Council,1514
+2023Q4,Dún Laoghaire Rathdown County Council,1239
+2023Q4,Donegal County Council,142
+2023Q4,Fingal County Council,627
+2023Q4,Galway County Council,219
+2023Q4,Galway City Council,80
+2023Q4,Kildare County Council,774
+2023Q4,Kilkenny County Council,255
+2023Q4,Kerry County Council,167
+2023Q4,Longford County Council,55
+2023Q4,Louth County Council,446
+2023Q4,Limerick City & County Council,242
+2023Q4,Leitrim County Council,25
+2023Q4,Laois County Council,241
+2023Q4,Meath County Council,453
+2023Q4,Monaghan County Council,54
+2023Q4,Mayo County Council,143
+2023Q4,Offaly County Council,225
+2023Q4,Roscommon County Council,70
+2023Q4,South Dublin County Council,788
+2023Q4,Sligo County Council,76
+2023Q4,Tipperary County Council,133
+2023Q4,Waterford City & County Council,138
+2023Q4,Westmeath County Council,275
+2023Q4,Wicklow County Council,401
+2023Q4,Wexford County Council,296
+2023Q4,Ireland,10200
+2024Q1,Cork City Council,237
+2024Q1,Clare County Council,127
+2024Q1,Cavan County Council,50
+2024Q1,Cork County Council,458
+2024Q1,Carlow County Council,57
+2024Q1,Dublin City Council,490
+2024Q1,Dún Laoghaire Rathdown County Council,380
+2024Q1,Donegal County Council,125
+2024Q1,Fingal County Council,293
+2024Q1,Galway County Council,210
+2024Q1,Galway City Council,66
+2024Q1,Kildare County Council,272
+2024Q1,Kilkenny County Council,119
+2024Q1,Kerry County Council,72
+2024Q1,Longford County Council,32
+2024Q1,Louth County Council,176
+2024Q1,Limerick City & County Council,191
+2024Q1,Leitrim County Council,18
+2024Q1,Laois County Council,144
+2024Q1,Meath County Council,467
+2024Q1,Monaghan County Council,65
+2024Q1,Mayo County Council,82
+2024Q1,Offaly County Council,97
+2024Q1,Roscommon County Council,56
+2024Q1,South Dublin County Council,696
+2024Q1,Sligo County Council,39
+2024Q1,Tipperary County Council,95
+2024Q1,Waterford City & County Council,147
+2024Q1,Westmeath County Council,88
+2024Q1,Wicklow County Council,274
+2024Q1,Wexford County Council,168
+2024Q1,Ireland,5791
+2024Q2,Cork City Council,301
+2024Q2,Clare County Council,102
+2024Q2,Cavan County Council,69
+2024Q2,Cork County Council,532
+2024Q2,Carlow County Council,66
+2024Q2,Dublin City Council,578
+2024Q2,Dún Laoghaire Rathdown County Council,439
+2024Q2,Donegal County Council,138
+2024Q2,Fingal County Council,343
+2024Q2,Galway County Council,260
+2024Q2,Galway City Council,74
+2024Q2,Kildare County Council,344
+2024Q2,Kilkenny County Council,109
+2024Q2,Kerry County Council,102
+2024Q2,Longford County Council,41
+2024Q2,Louth County Council,241
+2024Q2,Limerick City & County Council,224
+2024Q2,Leitrim County Council,31
+2024Q2,Laois County Council,129
+2024Q2,Meath County Council,381
+2024Q2,Monaghan County Council,64
+2024Q2,Mayo County Council,160
+2024Q2,Offaly County Council,62
+2024Q2,Roscommon County Council,33
+2024Q2,South Dublin County Council,701
+2024Q2,Sligo County Council,51
+2024Q2,Tipperary County Council,168
+2024Q2,Waterford City & County Council,203
+2024Q2,Westmeath County Council,184
+2024Q2,Wicklow County Council,406
+2024Q2,Wexford County Council,272
+2024Q2,Ireland,6808
+2024Q3,Cork City Council,306
+2024Q3,Clare County Council,159
+2024Q3,Cavan County Council,60
+2024Q3,Cork County Council,677
+2024Q3,Carlow County Council,47
+2024Q3,Dublin City Council,1125
+2024Q3,Dún Laoghaire Rathdown County Council,604
+2024Q3,Donegal County Council,178
+2024Q3,Fingal County Council,691
+2024Q3,Galway County Council,246
+2024Q3,Galway City Council,37
+2024Q3,Kildare County Council,350
+2024Q3,Kilkenny County Council,116
+2024Q3,Kerry County Council,130
+2024Q3,Longford County Council,34
+2024Q3,Louth County Council,362
+2024Q3,Limerick City & County Council,356
+2024Q3,Leitrim County Council,19
+2024Q3,Laois County Council,232
+2024Q3,Meath County Council,309
+2024Q3,Monaghan County Council,86
+2024Q3,Mayo County Council,143
+2024Q3,Offaly County Council,123
+2024Q3,Roscommon County Council,50
+2024Q3,South Dublin County Council,1309
+2024Q3,Sligo County Council,39
+2024Q3,Tipperary County Council,100
+2024Q3,Waterford City & County Council,224
+2024Q3,Westmeath County Council,112
+2024Q3,Wicklow County Council,296
+2024Q3,Wexford County Council,354
+2024Q3,Ireland,8874
+2024Q4,Cork City Council,375
+2024Q4,Clare County Council,146
+2024Q4,Cavan County Council,64
+2024Q4,Cork County Council,645
+2024Q4,Carlow County Council,100
+2024Q4,Dublin City Council,1155
+2024Q4,Dún Laoghaire Rathdown County Council,602
+2024Q4,Donegal County Council,188
+2024Q4,Fingal County Council,1099
+2024Q4,Galway County Council,246
+2024Q4,Galway City Council,96
+2024Q4,Kildare County Council,456
+2024Q4,Kilkenny County Council,158
+2024Q4,Kerry County Council,173
+2024Q4,Longford County Council,19
+2024Q4,Louth County Council,391
+2024Q4,Limerick City & County Council,230
+2024Q4,Leitrim County Council,50
+2024Q4,Laois County Council,148
+2024Q4,Meath County Council,462
+2024Q4,Monaghan County Council,38
+2024Q4,Mayo County Council,186
+2024Q4,Offaly County Council,111
+2024Q4,Roscommon County Council,56
+2024Q4,South Dublin County Council,374
+2024Q4,Sligo County Council,72
+2024Q4,Tipperary County Council,118
+2024Q4,Waterford City & County Council,165
+2024Q4,Westmeath County Council,96
+2024Q4,Wicklow County Council,362
+2024Q4,Wexford County Council,270
+2024Q4,Ireland,8651
+2025Q1,Cork City Council,278
+2025Q1,Clare County Council,129
+2025Q1,Cavan County Council,57
+2025Q1,Cork County Council,442
+2025Q1,Carlow County Council,25
+2025Q1,Dublin City Council,683
+2025Q1,Dún Laoghaire Rathdown County Council,241
+2025Q1,Donegal County Council,116
+2025Q1,Fingal County Council,620
+2025Q1,Galway County Council,206
+2025Q1,Galway City Council,89
+2025Q1,Kildare County Council,416
+2025Q1,Kilkenny County Council,122
+2025Q1,Kerry County Council,91
+2025Q1,Longford County Council,19
+2025Q1,Louth County Council,215
+2025Q1,Limerick City & County Council,174
+2025Q1,Leitrim County Council,11
+2025Q1,Laois County Council,139
+2025Q1,Meath County Council,298
+2025Q1,Monaghan County Council,70
+2025Q1,Mayo County Council,101
+2025Q1,Offaly County Council,100
+2025Q1,Roscommon County Council,36
+2025Q1,South Dublin County Council,353
+2025Q1,Sligo County Council,54
+2025Q1,Tipperary County Council,116
+2025Q1,Waterford City & County Council,164
+2025Q1,Westmeath County Council,75
+2025Q1,Wicklow County Council,305
+2025Q1,Wexford County Council,162
+2025Q1,Ireland,5907
+2025Q2,Cork City Council,327
+2025Q2,Clare County Council,187
+2025Q2,Cavan County Council,80
+2025Q2,Cork County Council,510
+2025Q2,Carlow County Council,52
+2025Q2,Dublin City Council,1149
+2025Q2,Dún Laoghaire Rathdown County Council,827
+2025Q2,Donegal County Council,154
+2025Q2,Fingal County Council,1201
+2025Q2,Galway County Council,220
+2025Q2,Galway City Council,98
+2025Q2,Kildare County Council,407
+2025Q2,Kilkenny County Council,143
+2025Q2,Kerry County Council,221
+2025Q2,Longford County Council,21
+2025Q2,Louth County Council,417
+2025Q2,Limerick City & County Council,221
+2025Q2,Leitrim County Council,36
+2025Q2,Laois County Council,230
+2025Q2,Meath County Council,482
+2025Q2,Monaghan County Council,63
+2025Q2,Mayo County Council,98
+2025Q2,Offaly County Council,67
+2025Q2,Roscommon County Council,28
+2025Q2,South Dublin County Council,626
+2025Q2,Sligo County Council,145
+2025Q2,Tipperary County Council,210
+2025Q2,Waterford City & County Council,134
+2025Q2,Westmeath County Council,236
+2025Q2,Wicklow County Council,273
+2025Q2,Wexford County Council,289
+2025Q2,Ireland,9152
+2025Q3,Cork City Council,495
+2025Q3,Clare County Council,145
+2025Q3,Cavan County Council,115
+2025Q3,Cork County Council,540
+2025Q3,Carlow County Council,47
+2025Q3,Dublin City Council,905
+2025Q3,Dún Laoghaire Rathdown County Council,488
+2025Q3,Donegal County Council,173
+2025Q3,Fingal County Council,758
+2025Q3,Galway County Council,277
+2025Q3,Galway City Council,120
+2025Q3,Kildare County Council,497
+2025Q3,Kilkenny County Council,84
+2025Q3,Kerry County Council,193
+2025Q3,Longford County Council,35
+2025Q3,Louth County Council,325
+2025Q3,Limerick City & County Council,233
+2025Q3,Leitrim County Council,17
+2025Q3,Laois County Council,231
+2025Q3,Meath County Council,618
+2025Q3,Monaghan County Council,88
+2025Q3,Mayo County Council,123
+2025Q3,Offaly County Council,75
+2025Q3,Roscommon County Council,64
+2025Q3,South Dublin County Council,1168
+2025Q3,Sligo County Council,117
+2025Q3,Tipperary County Council,218
+2025Q3,Waterford City & County Council,211
+2025Q3,Westmeath County Council,223
+2025Q3,Wicklow County Council,336
+2025Q3,Wexford County Council,278
+2025Q3,Ireland,9197
+2025Q4,Cork City Council,398
+2025Q4,Clare County Council,163
+2025Q4,Cavan County Council,98
+2025Q4,Cork County Council,725
+2025Q4,Carlow County Council,98
+2025Q4,Dublin City Council,1782
+2025Q4,Dún Laoghaire Rathdown County Council,483
+2025Q4,Donegal County Council,237
+2025Q4,Fingal County Council,1028
+2025Q4,Galway County Council,356
+2025Q4,Galway City Council,107
+2025Q4,Kildare County Council,854
+2025Q4,Kilkenny County Council,172
+2025Q4,Kerry County Council,217
+2025Q4,Longford County Council,23
+2025Q4,Louth County Council,582
+2025Q4,Limerick City & County Council,238
+2025Q4,Leitrim County Council,60
+2025Q4,Laois County Council,243
+2025Q4,Meath County Council,734
+2025Q4,Monaghan County Council,94
+2025Q4,Mayo County Council,176
+2025Q4,Offaly County Council,81
+2025Q4,Roscommon County Council,96
+2025Q4,South Dublin County Council,1369
+2025Q4,Sligo County Council,75
+2025Q4,Tipperary County Council,258
+2025Q4,Waterford City & County Council,211
+2025Q4,Westmeath County Council,206
+2025Q4,Wicklow County Council,464
+2025Q4,Wexford County Council,331
+2025Q4,Ireland,11959
+2026Q1,Cork City Council,408
+2026Q1,Clare County Council,151
+2026Q1,Cavan County Council,75
+2026Q1,Cork County Council,644
+2026Q1,Carlow County Council,49
+2026Q1,Dublin City Council,1013
+2026Q1,Dún Laoghaire Rathdown County Council,349
+2026Q1,Donegal County Council,229
+2026Q1,Fingal County Council,432
+2026Q1,Galway County Council,261
+2026Q1,Galway City Council,103
+2026Q1,Kildare County Council,505
+2026Q1,Kilkenny County Council,169
+2026Q1,Kerry County Council,201
+2026Q1,Longford County Council,33
+2026Q1,Louth County Council,449
+2026Q1,Limerick City & County Council,140
+2026Q1,Leitrim County Council,33
+2026Q1,Laois County Council,243
+2026Q1,Meath County Council,246
+2026Q1,Monaghan County Council,79
+2026Q1,Mayo County Council,130
+2026Q1,Offaly County Council,59
+2026Q1,Roscommon County Council,68
+2026Q1,South Dublin County Council,743
+2026Q1,Sligo County Council,73
+2026Q1,Tipperary County Council,181
+2026Q1,Waterford City & County Council,177
+2026Q1,Westmeath County Council,57
+2026Q1,Wicklow County Council,265
+2026Q1,Wexford County Council,291
+2026Q1,Ireland,7856
+2026Q2,Cork City Council,390
+2026Q2,Clare County Council,178
+2026Q2,Cavan County Council,108
+2026Q2,Cork County Council,509
+2026Q2,Carlow County Council,99
+2026Q2,Dublin City Council,1280
+2026Q2,Dún Laoghaire Rathdown County Council,307
+2026Q2,Donegal County Council,204
+2026Q2,Fingal County Council,1020
+2026Q2,Galway County Council,237
+2026Q2,Galway City Council,41
+2026Q2,Kildare County Council,592
+2026Q2,Kilkenny County Council,172
+2026Q2,Kerry County Council,193
+2026Q2,Longford County Council,64
+2026Q2,Louth County Council,476
+2026Q2,Limerick City & County Council,185
+2026Q2,Leitrim County Council,32
+2026Q2,Laois County Council,208
+2026Q2,Meath County Council,461
+2026Q2,Monaghan County Council,92
+2026Q2,Mayo County Council,115
+2026Q2,Offaly County Council,145
+2026Q2,Roscommon County Council,74
+2026Q2,South Dublin County Council,573
+2026Q2,Sligo County Council,112
+2026Q2,Tipperary County Council,169
+2026Q2,Waterford City & County Council,151
+2026Q2,Westmeath County Council,168
+2026Q2,Wicklow County Council,198
+2026Q2,Wexford County Council,270
+2026Q2,Ireland,8823
+2026Q3,Cork City Council,643
+2026Q3,Clare County Council,162
+2026Q3,Cavan County Council,95
+2026Q3,Cork County Council,698
+2026Q3,Carlow County Council,57
+2026Q3,Dublin City Council,1214
+2026Q3,Dún Laoghaire Rathdown County Council,741
+2026Q3,Donegal County Council,220
+2026Q3,Fingal County Council,972
+2026Q3,Galway County Council,334
+2026Q3,Galway City Council,216
+2026Q3,Kildare County Council,572
+2026Q3,Kilkenny County Council,158
+2026Q3,Kerry County Council,154
+2026Q3,Longford County Council,67
+2026Q3,Louth County Council,370
+2026Q3,Limerick City & County Council,236
+2026Q3,Leitrim County Council,22
+2026Q3,Laois County Council,160
+2026Q3,Meath County Council,584
+2026Q3,Monaghan County Council,67
+2026Q3,Mayo County Council,145
+2026Q3,Offaly County Council,122
+2026Q3,Roscommon County Council,82
+2026Q3,South Dublin County Council,793
+2026Q3,Sligo County Council,77
+2026Q3,Tipperary County Council,148
+2026Q3,Waterford City & County Council,241
+2026Q3,Westmeath County Council,224
+2026Q3,Wicklow County Council,266
+2026Q3,Wexford County Council,314
+2026Q3,Ireland,10154
