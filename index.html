@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ireland Rent and Affordability Monitor · Anissa Tri Lahitani</title>
+  <meta name="description" content="New and existing tenancy rents in Ireland, and the share of average pay that rent takes. Built from RTB, ESRI and CSO figures by Anissa Tri Lahitani.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the monitor</a>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <div class="mark"><img src="assets/mark.svg" alt=""></div>
+        <div>
+          <b>Ireland Rent and Affordability Monitor</b>
+          <span>Anissa Tri Lahitani · RTB/ESRI Rent Index, CSO earnings and completions</span>
+        </div>
+      </div>
+      <p class="stamp" id="stamp">Rent 2026 Q2<br>Completions 2026 Q3</p>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div>
+          <p class="kicker">What a new tenancy costs, and what that takes from pay</p>
+          <h1>New rents rose faster than existing rents, and faster outside Dublin.</h1>
+          <p class="lede" id="lede">In 2026 Q2 the national standardised average rent for a new tenancy was €1,953, up 12.8% on the year. Existing tenancies stood at €1,548, up 4.3%. A new national rent took 43.2% of average monthly earnings.</p>
+        </div>
+        <aside class="note">
+          <b>How to read this</b>
+          The rent figures are standardised averages from the RTB/ESRI Rent Index. They are not the rent on one listing. The pay comparison uses national average weekly earnings, converted to a month. It is not a household budget.
+        </aside>
+      </section>
+
+      <section class="kpis" id="kpis" aria-label="Headline figures"></section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>County rents in 2026 Q2</h2>
+            <p class="sub">Choose a county. The comparison uses the same national average pay for every county, because CSO earnings here are not published by county.</p>
+          </div>
+          <label class="picker">County
+            <select id="countySelect"></select>
+          </label>
+        </div>
+        <div class="county-grid">
+          <div>
+            <div class="toolbar" role="group" aria-label="Rank counties by">
+              <button class="chip" type="button" data-rank="rent" aria-pressed="true">New rent</button>
+              <button class="chip" type="button" data-rank="yoy" aria-pressed="false">Yearly rise</button>
+              <button class="chip" type="button" data-rank="share" aria-pressed="false">Share of pay</button>
+            </div>
+            <div class="bars" id="countyBars"></div>
+          </div>
+          <article class="detail" id="countyDetail" aria-live="polite"></article>
+        </div>
+      </section>
+
+      <section class="split">
+        <article class="panel">
+          <h2>National rent since 2022</h2>
+          <p class="sub">New tenancies and existing tenancies of at least one year. Standardised average rent, euro per month.</p>
+          <svg class="chart" id="nationalChart" viewBox="0 0 720 280" role="img" aria-label="National new and existing rents"></svg>
+          <div class="legend">
+            <span><i class="sw new"></i>New tenancies</span>
+            <span><i class="sw old"></i>Existing tenancies</span>
+          </div>
+        </article>
+        <article class="panel">
+          <h2>New rents by region</h2>
+          <p class="sub">Dublin, the rest of the Greater Dublin Area, and the rest of Ireland.</p>
+          <svg class="chart" id="regionChart" viewBox="0 0 720 280" role="img" aria-label="New tenancy rents by region"></svg>
+          <div class="legend">
+            <span><i class="sw dublin"></i>Dublin</span>
+            <span><i class="sw gda"></i>GDA excluding Dublin</span>
+            <span><i class="sw rest"></i>Outside GDA</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="split">
+        <article class="panel">
+          <h2 id="trendTitle">Dublin new and existing rents</h2>
+          <p class="sub" id="trendSub">County series from the RTB/ESRI index.</p>
+          <svg class="chart" id="countyChart" viewBox="0 0 720 260" role="img" aria-label="Selected county rent trend"></svg>
+          <div class="legend">
+            <span><i class="sw new"></i>New tenancies</span>
+            <span><i class="sw old"></i>Existing tenancies</span>
+          </div>
+        </article>
+        <article class="panel">
+          <h2>New homes completed</h2>
+          <p class="sub">CSO new dwelling completions. Rent is reported to 2026 Q2. Completions run to 2026 Q3, so the two series are one quarter apart.</p>
+          <svg class="chart" id="supplyChart" viewBox="0 0 720 260" role="img" aria-label="Quarterly new dwelling completions"></svg>
+          <p class="sub" id="supplyNote"></p>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>County table, 2026 Q2</h2>
+        <p class="sub">New rent, yearly change, existing rent, and new rent as a share of national average monthly earnings.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>County</th>
+                <th>New rent</th>
+                <th>New rent, yearly</th>
+                <th>Existing rent</th>
+                <th>New rent share of pay</th>
+              </tr>
+            </thead>
+            <tbody id="countyTable"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel methods">
+        <h2>Methods, sources and limits</h2>
+        <div class="methods-grid">
+          <div>
+            <h3>Question</h3>
+            <p>What are new and existing tenancy rents in Ireland, and what share of average pay does a new rent take?</p>
+            <h3>Data</h3>
+            <ul>
+              <li><a href="https://www.rtb.ie/">RTB/ESRI Rent Index</a>, online tables for new tenancies and existing tenancies, 2026 Q2.</li>
+              <li><a href="https://data.cso.ie/table/EHQ03">CSO EHQ03</a>, average weekly earnings, all employees, all sectors.</li>
+              <li><a href="https://data.cso.ie/table/NDQ01">CSO NDQ01</a> and <a href="https://data.cso.ie/table/NDQ06">NDQ06</a>, new dwelling completions.</li>
+              <li><a href="https://data.cso.ie/table/RIQ02">CSO RIQ02</a> is kept as a check. That average-rent series currently ends in 2025 Q4, so it is not the headline.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Method</h3>
+            <ul>
+              <li>Read the published RTB tables and keep the standardised average rent.</li>
+              <li>Match each rent quarter to average weekly earnings in the same quarter.</li>
+              <li>Monthly earnings = weekly earnings × 52 / 12. Rent share = standardised rent ÷ monthly earnings.</li>
+              <li>Dublin completions are the four Dublin local authorities, divided by the national total.</li>
+            </ul>
+            <h3>Limits</h3>
+            <ul>
+              <li>A standardised average is not the rent on one home, and the new-tenancy index does not follow the same homes over time.</li>
+              <li>Existing tenancies are registrations of at least one year, including renewals. They are not a matched panel of the new tenancies.</li>
+              <li>The pay comparison uses a national average. It does not describe one household, and it does not use county earnings.</li>
+              <li>Completions measure new homes connected to the electricity network. They are not the same thing as homes offered for rent.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="muted">Portfolio case study by Anissa Tri Lahitani, MSc Data &amp; Computational Science, University College Dublin.</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>Sources: RTB/ESRI Rent Index Q2 2026, CSO EHQ03, CSO NDQ01 and NDQ06.</span>
+      <span>Designed by Anissa Tri Lahitani</span>
+    </footer>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
