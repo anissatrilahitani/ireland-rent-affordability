@@ -52,7 +52,7 @@ python scripts/build_analysis.py
 python scripts/build_tableau_workbook.py
 ```
 
-The public site is published from `web/` by GitHub Pages.
+The public site is the contents of `web/`, published with GitHub Pages.
 
 Open `tableau/Ireland Rent and Affordability Monitor.twbx` in Tableau Public. The packaged workbook contains four charts and the dashboard.
 
